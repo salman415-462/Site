@@ -106,6 +106,8 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection("about")} className="text-foreground hover:text-primary transition-colors">About</button>
               <button onClick={() => scrollToSection("skills")} className="text-foreground hover:text-primary transition-colors">Skills</button>
               <button onClick={() => scrollToSection("projects")} className="text-foreground hover:text-primary transition-colors">Projects</button>
+              <button onClick={() => scrollToSection("certifications")} className="text-foreground hover:text-primary transition-colors">Certifications</button>
+              <button onClick={() => scrollToSection("education")} className="text-foreground hover:text-primary transition-colors">Education</button>
               <button onClick={() => scrollToSection("contact")} className="text-foreground hover:text-primary transition-colors">Contact</button>
               <ThemeToggle />
             </div>
@@ -127,6 +129,8 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection("about")} className="block w-full text-left py-2 hover:text-primary transition-colors">About</button>
               <button onClick={() => scrollToSection("skills")} className="block w-full text-left py-2 hover:text-primary transition-colors">Skills</button>
               <button onClick={() => scrollToSection("projects")} className="block w-full text-left py-2 hover:text-primary transition-colors">Projects</button>
+              <button onClick={() => scrollToSection("certifications")} className="block w-full text-left py-2 hover:text-primary transition-colors">Certifications</button>
+              <button onClick={() => scrollToSection("education")} className="block w-full text-left py-2 hover:text-primary transition-colors">Education</button>
               <button onClick={() => scrollToSection("contact")} className="block w-full text-left py-2 hover:text-primary transition-colors">Contact</button>
             </div>
           </div>
@@ -134,7 +138,7 @@ export default function Portfolio() {
       </nav>
 
       {/* Hero Section */}
-      <section id="home" className="min-h-screen flex items-center justify-center pt-16">
+      <section id="home" className="min-h-screen flex items-center justify-center pt-16 hero-gradient">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <div className="space-y-8">
             <h1 className="text-5xl md:text-7xl font-bold text-foreground">
@@ -248,7 +252,7 @@ export default function Portfolio() {
       </section>
 
       {/* Skills Section */}
-      <section id="skills" className={`py-24 bg-muted/30 ${visibleSections.includes("skills") ? "fade-in" : "opacity-0"}`}>
+      <section id="skills" className={`py-24 section-gradient ${visibleSections.includes("skills") ? "fade-in" : "opacity-0"}`}>
         <div className="max-w-6xl mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-foreground mb-4">Skills & Expertise</h2>
@@ -259,7 +263,7 @@ export default function Portfolio() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {skills.map((skill) => (
-              <Card key={skill.name} className="clean-card">
+              <Card key={skill.name} className="skill-card">
                 <CardContent className="p-6 text-center">
                   <div className="text-2xl font-bold text-primary mb-2">{skill.level}%</div>
                   <h3 className="font-semibold mb-2">{skill.name}</h3>
@@ -287,7 +291,7 @@ export default function Portfolio() {
 
           <div className="grid lg:grid-cols-3 gap-8">
             {projects.map((project, index) => (
-              <Card key={index} className="clean-card group">
+              <Card key={index} className="project-card group">
                 <CardHeader>
                   <div className="flex justify-between items-start">
                     <Badge variant="outline">{project.type}</Badge>
@@ -313,8 +317,186 @@ export default function Portfolio() {
         </div>
       </section>
 
+      {/* Certifications Section */}
+      <section id="certifications" className={`py-24 section-gradient ${visibleSections.includes("certifications") ? "fade-in" : "opacity-0"}`}>
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-foreground mb-4">Certifications</h2>
+            <p className="text-xl text-muted-foreground">
+              Professional certifications and achievements in quality assurance
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <Card className="cert-card">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Award className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-semibold mb-2">ISTQB Foundation Level</h3>
+                <p className="text-muted-foreground mb-3">International Software Testing Qualifications Board</p>
+                <Badge variant="secondary">2023</Badge>
+              </CardContent>
+            </Card>
+
+            <Card className="cert-card">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <TestTube className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-semibold mb-2">Selenium WebDriver</h3>
+                <p className="text-muted-foreground mb-3">Advanced Test Automation Certification</p>
+                <Badge variant="secondary">2023</Badge>
+              </CardContent>
+            </Card>
+
+            <Card className="cert-card">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Code className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-semibold mb-2">Python for Testing</h3>
+                <p className="text-muted-foreground mb-3">Test Automation with Python Certification</p>
+                <Badge variant="secondary">2022</Badge>
+              </CardContent>
+            </Card>
+
+            <Card className="cert-card">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Globe className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-semibold mb-2">API Testing</h3>
+                <p className="text-muted-foreground mb-3">REST API Testing and Validation</p>
+                <Badge variant="secondary">2022</Badge>
+              </CardContent>
+            </Card>
+
+            <Card className="cert-card">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Zap className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-semibold mb-2">Agile Testing</h3>
+                <p className="text-muted-foreground mb-3">Agile and Scrum Testing Methodologies</p>
+                <Badge variant="secondary">2022</Badge>
+              </CardContent>
+            </Card>
+
+            <Card className="cert-card">
+              <CardContent className="p-6 text-center">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Shield className="h-8 w-8 text-primary" />
+                </div>
+                <h3 className="text-xl font-semibold mb-2">Security Testing</h3>
+                <p className="text-muted-foreground mb-3">Web Application Security Testing</p>
+                <Badge variant="secondary">2023</Badge>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Education Section */}
+      <section id="education" className={`py-24 ${visibleSections.includes("education") ? "fade-in" : "opacity-0"}`}>
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-foreground mb-4">Education</h2>
+            <p className="text-xl text-muted-foreground">
+              Academic background and continuous learning journey
+            </p>
+          </div>
+
+          <div className="space-y-8">
+            <Card className="education-card">
+              <CardContent className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                    <GraduationCap className="h-8 w-8 text-primary" />
+                  </div>
+                  <div className="flex-1">
+                    <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                      <div>
+                        <h3 className="text-2xl font-bold text-foreground">Bachelor of Science in Computer Science</h3>
+                        <p className="text-lg text-muted-foreground">University of Engineering & Technology</p>
+                      </div>
+                      <div className="text-right">
+                        <Badge variant="outline" className="text-sm">2020 - 2024</Badge>
+                        <p className="text-sm text-muted-foreground mt-1">GPA: 3.8/4.0</p>
+                      </div>
+                    </div>
+                    <div className="grid md:grid-cols-2 gap-6">
+                      <div>
+                        <h4 className="font-semibold text-foreground mb-2">Relevant Coursework:</h4>
+                        <ul className="text-muted-foreground space-y-1">
+                          <li>• Software Engineering & Testing</li>
+                          <li>• Database Systems & Management</li>
+                          <li>• Data Structures & Algorithms</li>
+                          <li>• Software Quality Assurance</li>
+                          <li>• Web Development & Technologies</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-foreground mb-2">Key Projects:</h4>
+                        <ul className="text-muted-foreground space-y-1">
+                          <li>• Automated Testing Framework Development</li>
+                          <li>• CI/CD Pipeline Implementation</li>
+                          <li>• Web Application Testing Suite</li>
+                          <li>• API Testing & Documentation</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="education-card">
+              <CardContent className="p-8">
+                <div className="flex items-start gap-6">
+                  <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Award className="h-8 w-8 text-primary" />
+                  </div>
+                  <div className="flex-1">
+                    <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                      <div>
+                        <h3 className="text-2xl font-bold text-foreground">QA Automation Specialist Program</h3>
+                        <p className="text-lg text-muted-foreground">SDET Academy</p>
+                      </div>
+                      <div className="text-right">
+                        <Badge variant="outline" className="text-sm">2023</Badge>
+                        <p className="text-sm text-muted-foreground mt-1">Honor Graduate</p>
+                      </div>
+                    </div>
+                    <div className="grid md:grid-cols-2 gap-6">
+                      <div>
+                        <h4 className="font-semibold text-foreground mb-2">Focus Areas:</h4>
+                        <ul className="text-muted-foreground space-y-1">
+                          <li>• Test Automation Architecture</li>
+                          <li>• API Testing & Validation</li>
+                          <li>• Performance Testing</li>
+                          <li>• Mobile Testing Strategies</li>
+                          <li>• DevOps for QA Engineers</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-foreground mb-2">Capstone Project:</h4>
+                        <p className="text-muted-foreground">
+                          Built comprehensive automation framework for e-commerce platform with 95% test coverage, 
+                          including API testing, UI automation, and performance testing components.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       {/* Contact Section */}
-      <section id="contact" className={`py-24 bg-muted/30 ${visibleSections.includes("contact") ? "fade-in" : "opacity-0"}`}>
+      <section id="contact" className={`py-24 section-gradient ${visibleSections.includes("contact") ? "fade-in" : "opacity-0"}`}>
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-foreground mb-4">Let's Work Together</h2>
@@ -346,7 +528,7 @@ export default function Portfolio() {
             <div>
               <h3 className="text-2xl font-semibold mb-6">Connect</h3>
               <div className="space-y-4">
-                <Card className="clean-card">
+                <Card className="contact-card">
                   <CardContent className="p-4">
                     <div className="flex items-center gap-3">
                       <Mail className="h-5 w-5 text-primary" />
@@ -358,7 +540,7 @@ export default function Portfolio() {
                   </CardContent>
                 </Card>
 
-                <Card className="clean-card">
+                <Card className="contact-card">
                   <CardContent className="p-4">
                     <div className="flex items-center gap-3">
                       <Linkedin className="h-5 w-5 text-primary" />
@@ -370,7 +552,7 @@ export default function Portfolio() {
                   </CardContent>
                 </Card>
 
-                <Card className="clean-card">
+                <Card className="contact-card">
                   <CardContent className="p-4">
                     <div className="flex items-center gap-3">
                       <Github className="h-5 w-5 text-primary" />
