@@ -1,0 +1,94 @@
+Build a modern, visually polished, front-end only portfolio website for Muhammad Salman, a QA Automation Engineer. The goal is to impress hiring managers and make them say “we need to hire this guy.”
+
+👤 Identity:
+Name: Muhammad Salman
+
+Role: QA Automation Engineer | Tester | Python + Selenium + Pytest
+
+Tagline: “Testing beyond expectations, automation beyond limits.”
+
+💡 Overall Look:
+A clean, modern UI like a dashboard or professional testing report layout.
+
+Use subtle animations, glassmorphism or neumorphism to give a sleek and intelligent look.
+
+A light/dark toggle option for theme flexibility.
+
+Use colors like blue, white, green, and subtle code-themed elements (like a typing effect, test logs, terminal headers).
+
+🧩 Sections to Include:
+🏠 Hero (Top Section)
+Typing effect: Welcome to Muhammad Salman's Portfolio
+
+Subtitle: QA Automation Engineer | Building Reliable Systems
+
+Professional image or SVG illustration of QA/testing (can be replaced with real image later)
+
+"Hire Me" button linked to email
+
+👨‍💻 About Me
+Short and confident summary: Passionate about testing, automation, and quality assurance with real-world experience and projects.
+
+Emphasis on analytical thinking and problem solving
+
+🔧 Skills
+Display skills in categories:
+
+Testing Tools: Selenium, Pytest, Postman, JMeter
+
+Languages: Python, JavaScript
+
+Dev/Test Tools: Git, Jenkins, Jira
+
+Methodologies: Agile, Manual Testing, Regression, TDD
+
+Use animated bars, icons, or cards to showcase each skill
+
+📂 Projects
+Display 3–4 testing/automation projects:
+
+Example: Automated Regression Suite for E-commerce App
+
+Include: project name, tools used, summary, GitHub/demo link
+
+Cards should include badges like [Selenium] [Pytest] [Live Demo]
+
+🏅 Certifications
+Display badges or logos of certifications with names and issuing authorities
+
+Google Cybersecurity
+
+Selenium Bootcamp
+
+Git and CI/CD fundamentals
+
+🎓 Education
+Cleanly designed timeline or cards showing university, program, years
+
+📬 Contact
+Interactive contact form (email only for now)
+
+Icons for LinkedIn, GitHub, Email
+
+Optional: embedded LinkedIn profile preview
+
+🛠️ Tech Stack
+HTML5, Tailwind CSS or SCSS
+
+Vanilla JavaScript or React (if supported)
+
+Responsive on all devices (use media queries or responsive design)
+
+Include AOS (Animate on Scroll) or Framer Motion for transitions
+
+👀 Extras (Optional)
+"Download Resume" button
+
+"View My GitHub Contributions" widget
+
+"Test Case Logs Viewer" styled section (fake logs, just for effect)
+
+Light animation like progress bars updating automatically
+
+Footer with copyright
+
