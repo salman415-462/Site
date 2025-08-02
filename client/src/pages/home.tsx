@@ -228,56 +228,94 @@ export default function Home() {
       </nav>
 
       {/* Hero Section */}
-      <section id="home" className="min-h-screen flex items-center justify-center pt-16">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <Card className="terminal-window">
+      <section id="home" className="min-h-screen flex items-center justify-center pt-16 relative cyber-grid">
+        <div className="hero-glow absolute inset-0 pointer-events-none"></div>
+        <div className="max-w-6xl mx-auto px-4 text-center relative z-10">
+          <Card className="terminal-window neon-border">
             <div className="terminal-header">
-              <div className="terminal-dot bg-red-500"></div>
-              <div className="terminal-dot bg-yellow-500"></div>
-              <div className="terminal-dot bg-green-500"></div>
-              <span className="text-muted-foreground text-sm ml-2">Terminal - 120x40</span>
+              <div className="terminal-dot bg-red-500 hover:shadow-red-500/50"></div>
+              <div className="terminal-dot bg-yellow-500 hover:shadow-yellow-500/50"></div>
+              <div className="terminal-dot bg-green-500 hover:shadow-green-500/50"></div>
+              <span className="text-muted-foreground text-sm ml-4 font-mono">muhammad_salman@qa-portfolio ~ % </span>
             </div>
-            <CardContent className="terminal-content text-left space-y-6">
-              <div>
-                <span className="text-green-500">root@portfolio:~$</span>{" "}
-                <span className="text-blue-500">whoami</span>
-              </div>
-              <div className="text-2xl md:text-4xl font-bold terminal-glow text-green-500">
-                Muhammad Salman
-              </div>
-              
-              <div>
-                <span className="text-green-500">root@portfolio:~$</span>{" "}
-                <span className="text-blue-500">cat role.txt</span>
-              </div>
-              <div className="text-lg md:text-xl text-muted-foreground">
-                QA Automation Engineer | Python + Selenium + Pytest
+            <CardContent className="terminal-content text-left space-y-8">
+              <div className="space-y-4">
+                <div className="flex items-center gap-2">
+                  <span className="text-primary font-bold">➜</span>
+                  <span className="text-primary">~</span>
+                  <span className="text-blue-400">whoami</span>
+                </div>
+                <div className="text-4xl md:text-6xl font-bold bg-gradient-to-r from-green-400 via-blue-400 to-purple-400 bg-clip-text text-transparent animate-pulse">
+                  Muhammad Salman
+                </div>
               </div>
               
-              <div>
-                <span className="text-green-500">root@portfolio:~$</span>{" "}
-                <span className="text-blue-500">echo $TAGLINE</span>
-              </div>
-              <div className="text-yellow-500 italic mb-8">
-                "{currentTextIndex < texts.length ? typedText : texts[texts.length - 1]}"
-                <span className="animate-pulse">|</span>
+              <div className="space-y-4">
+                <div className="flex items-center gap-2">
+                  <span className="text-primary font-bold">➜</span>
+                  <span className="text-primary">~</span>
+                  <span className="text-blue-400">cat</span>
+                  <span className="text-yellow-400">./role.txt</span>
+                </div>
+                <div className="text-xl md:text-3xl text-foreground font-semibold">
+                  <span className="text-green-400">QA Automation Engineer</span> | 
+                  <span className="text-blue-400"> Python</span> + 
+                  <span className="text-purple-400"> Selenium</span> + 
+                  <span className="text-orange-400"> Pytest</span>
+                </div>
               </div>
               
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <div className="space-y-4">
+                <div className="flex items-center gap-2">
+                  <span className="text-primary font-bold">➜</span>
+                  <span className="text-primary">~</span>
+                  <span className="text-blue-400">echo</span>
+                  <span className="text-yellow-400">"$MISSION"</span>
+                </div>
+                <div className="text-lg md:text-xl text-yellow-400 italic font-mono border-l-4 border-yellow-400 pl-4">
+                  "{currentTextIndex < texts.length ? typedText : texts[texts.length - 1]}"
+                  <span className="animate-pulse text-green-400">█</span>
+                </div>
+              </div>
+
+              <div className="space-y-4">
+                <div className="flex items-center gap-2">
+                  <span className="text-primary font-bold">➜</span>
+                  <span className="text-primary">~</span>
+                  <span className="text-blue-400">ls</span>
+                  <span className="text-yellow-400">--skills</span>
+                </div>
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+                  <Badge variant="outline" className="neon-border border-green-400 text-green-400">Test Automation</Badge>
+                  <Badge variant="outline" className="neon-border border-blue-400 text-blue-400">Selenium</Badge>
+                  <Badge variant="outline" className="neon-border border-purple-400 text-purple-400">Python</Badge>
+                  <Badge variant="outline" className="neon-border border-orange-400 text-orange-400">CI/CD</Badge>
+                </div>
+              </div>
+              
+              <div className="flex flex-col sm:flex-row gap-6 justify-center pt-8">
                 <Button 
                   onClick={() => scrollToSection("contact")}
-                  className="bg-green-500 hover:bg-green-600 text-black font-semibold"
+                  className="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-black font-bold text-lg px-8 py-3 rounded-lg shadow-lg hover:shadow-green-500/25 transition-all duration-300"
                 >
-                  <Mail className="mr-2 h-4 w-4" />
-                  Hire Me
+                  <Mail className="mr-2 h-5 w-5" />
+                  Hire Me Now
                 </Button>
                 <Button 
                   variant="outline"
                   onClick={() => scrollToSection("projects")}
-                  className="border-green-500 text-green-500 hover:bg-green-500 hover:text-black"
+                  className="border-2 border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white font-bold text-lg px-8 py-3 rounded-lg shadow-lg hover:shadow-blue-500/25 transition-all duration-300"
                 >
-                  <Code className="mr-2 h-4 w-4" />
+                  <Code className="mr-2 h-5 w-5" />
                   View Projects
+                </Button>
+                <Button 
+                  variant="outline"
+                  onClick={() => window.open('#', '_blank')}
+                  className="border-2 border-purple-500 text-purple-400 hover:bg-purple-500 hover:text-white font-bold text-lg px-8 py-3 rounded-lg shadow-lg hover:shadow-purple-500/25 transition-all duration-300"
+                >
+                  <Download className="mr-2 h-5 w-5" />
+                  Download CV
                 </Button>
               </div>
             </CardContent>
@@ -417,64 +455,102 @@ export default function Home() {
 
       {/* Projects Section */}
       <section id="projects" className={`py-20 ${visibleSections.includes("projects") ? "fade-in" : "opacity-0"}`}>
-        <div className="max-w-6xl mx-auto px-4">
-          <Card className="terminal-window">
+        <div className="max-w-7xl mx-auto px-4">
+          <Card className="terminal-window neon-border">
             <div className="terminal-header">
-              <div className="terminal-dot bg-red-500"></div>
-              <div className="terminal-dot bg-yellow-500"></div>
-              <div className="terminal-dot bg-green-500"></div>
-              <span className="text-muted-foreground text-sm ml-2">project_logs.txt</span>
+              <div className="terminal-dot bg-red-500 hover:shadow-red-500/50"></div>
+              <div className="terminal-dot bg-yellow-500 hover:shadow-yellow-500/50"></div>
+              <div className="terminal-dot bg-green-500 hover:shadow-green-500/50"></div>
+              <span className="text-muted-foreground text-sm ml-4 font-mono">project_showcase.log</span>
             </div>
             <CardContent className="terminal-content">
-              <div className="mb-6">
-                <span className="text-green-500">root@portfolio:~$</span>{" "}
-                <span className="text-blue-500">find ./projects -name "*.test" -type f</span>
+              <div className="mb-8">
+                <div className="flex items-center gap-2 mb-2">
+                  <span className="text-primary font-bold">➜</span>
+                  <span className="text-primary">~</span>
+                  <span className="text-blue-400">find</span>
+                  <span className="text-yellow-400">./projects</span>
+                  <span className="text-green-400">-name</span>
+                  <span className="text-purple-400">"*.automation"</span>
+                </div>
+                <div className="text-green-400 font-mono">Found {projects.length} automation projects...</div>
               </div>
               
-              <div className="grid md:grid-cols-2 gap-6">
+              <div className="grid lg:grid-cols-2 gap-8">
                 {projects.map((project, index) => (
-                  <Card key={index} className="project-card bg-muted/50 hover:bg-muted/70">
-                    <CardHeader>
-                      <div className="flex items-center justify-between">
-                        <CardTitle className="text-yellow-500 text-xl">{project.title}</CardTitle>
-                        <project.icon className="h-6 w-6 text-green-500" />
+                  <Card key={index} className="project-card bg-gradient-to-br from-muted/50 to-muted/30 border-2 border-transparent hover:border-primary/50 transition-all duration-500">
+                    <CardHeader className="relative">
+                      <div className="absolute -top-2 -right-2">
+                        <div className="w-12 h-12 bg-gradient-to-br from-primary to-blue-500 rounded-full flex items-center justify-center shadow-lg">
+                          <project.icon className="h-6 w-6 text-white" />
+                        </div>
                       </div>
+                      <CardTitle className="text-2xl bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent font-bold pr-12">
+                        {project.title}
+                      </CardTitle>
                     </CardHeader>
-                    <CardContent>
-                      <p className="text-muted-foreground mb-4">
+                    <CardContent className="space-y-4">
+                      <p className="text-muted-foreground leading-relaxed text-sm">
                         {project.description}
                       </p>
-                      <div className="flex flex-wrap gap-2 mb-4">
-                        {project.technologies.map((tech) => (
-                          <Badge key={tech} variant="outline" className="text-xs">
-                            {tech}
-                          </Badge>
-                        ))}
+                      
+                      <div className="space-y-3">
+                        <div className="text-xs text-green-400 font-mono">Technologies:</div>
+                        <div className="flex flex-wrap gap-2">
+                          {project.technologies.map((tech, techIndex) => (
+                            <Badge 
+                              key={tech} 
+                              variant="outline" 
+                              className={`text-xs font-semibold border-2 transition-all duration-300 hover:scale-105 ${
+                                techIndex % 4 === 0 ? 'border-green-400 text-green-400 hover:bg-green-400/10' :
+                                techIndex % 4 === 1 ? 'border-blue-400 text-blue-400 hover:bg-blue-400/10' :
+                                techIndex % 4 === 2 ? 'border-purple-400 text-purple-400 hover:bg-purple-400/10' :
+                                'border-orange-400 text-orange-400 hover:bg-orange-400/10'
+                              }`}
+                            >
+                              {tech}
+                            </Badge>
+                          ))}
+                        </div>
                       </div>
-                      <div className="flex gap-4">
-                        {project.links.map((link, linkIndex) => (
-                          <Button
-                            key={linkIndex}
-                            variant="ghost"
-                            size="sm"
-                            className="text-green-500 hover:text-green-600 p-0"
-                          >
-                            {link.type === "github" && <Github className="mr-1 h-4 w-4" />}
-                            {link.type === "demo" && <ExternalLink className="mr-1 h-4 w-4" />}
-                            {link.type === "docs" && <FileText className="mr-1 h-4 w-4" />}
-                            {link.type === "dashboard" && <Cpu className="mr-1 h-4 w-4" />}
-                            {link.type === "video" && <ExternalLink className="mr-1 h-4 w-4" />}
-                            {link.type.charAt(0).toUpperCase() + link.type.slice(1)}
-                          </Button>
-                        ))}
+                      
+                      <div className="space-y-3 pt-4 border-t border-border/50">
+                        <div className="text-xs text-blue-400 font-mono">Quick Actions:</div>
+                        <div className="flex flex-wrap gap-3">
+                          {project.links.map((link, linkIndex) => (
+                            <Button
+                              key={linkIndex}
+                              variant="outline"
+                              size="sm"
+                              className={`font-mono text-xs border-2 transition-all duration-300 hover:scale-105 ${
+                                link.type === "github" ? 'border-purple-500 text-purple-400 hover:bg-purple-500/10' :
+                                link.type === "demo" ? 'border-blue-500 text-blue-400 hover:bg-blue-500/10' :
+                                link.type === "docs" ? 'border-green-500 text-green-400 hover:bg-green-500/10' :
+                                'border-orange-500 text-orange-400 hover:bg-orange-500/10'
+                              }`}
+                            >
+                              {link.type === "github" && <Github className="mr-1 h-3 w-3" />}
+                              {link.type === "demo" && <ExternalLink className="mr-1 h-3 w-3" />}
+                              {link.type === "docs" && <FileText className="mr-1 h-3 w-3" />}
+                              {link.type === "dashboard" && <Cpu className="mr-1 h-3 w-3" />}
+                              {link.type === "video" && <ExternalLink className="mr-1 h-3 w-3" />}
+                              {link.type.charAt(0).toUpperCase() + link.type.slice(1)}
+                            </Button>
+                          ))}
+                        </div>
                       </div>
                     </CardContent>
                   </Card>
                 ))}
               </div>
               
-              <div className="mt-6 text-green-500">
-                Project search completed. {projects.length} test suites found.
+              <div className="mt-8 p-4 bg-muted/30 rounded-lg border-l-4 border-green-400">
+                <div className="text-green-400 font-mono text-sm">
+                  ✓ Project scan completed successfully
+                </div>
+                <div className="text-muted-foreground text-xs mt-1">
+                  Found {projects.length} automation test suites | Coverage: 100% | Status: All systems operational
+                </div>
               </div>
             </CardContent>
           </Card>
@@ -596,124 +672,179 @@ export default function Home() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className={`py-20 ${visibleSections.includes("contact") ? "fade-in" : "opacity-0"}`}>
-        <div className="max-w-4xl mx-auto px-4">
-          <Card className="terminal-window">
+      <section id="contact" className={`py-20 ${visibleSections.includes("contact") ? "fade-in" : "opacity-0"} relative cyber-grid`}>
+        <div className="hero-glow absolute inset-0 pointer-events-none opacity-30"></div>
+        <div className="max-w-6xl mx-auto px-4 relative z-10">
+          <Card className="terminal-window neon-border">
             <div className="terminal-header">
-              <div className="terminal-dot bg-red-500"></div>
-              <div className="terminal-dot bg-yellow-500"></div>
-              <div className="terminal-dot bg-green-500"></div>
-              <span className="text-muted-foreground text-sm ml-2">contact_form.sh</span>
+              <div className="terminal-dot bg-red-500 hover:shadow-red-500/50"></div>
+              <div className="terminal-dot bg-yellow-500 hover:shadow-yellow-500/50"></div>
+              <div className="terminal-dot bg-green-500 hover:shadow-green-500/50"></div>
+              <span className="text-muted-foreground text-sm ml-4 font-mono">contact_interface.sh</span>
             </div>
             <CardContent className="terminal-content">
-              <div className="mb-6">
-                <span className="text-green-500">root@portfolio:~$</span>{" "}
-                <span className="text-blue-500">./contact_form.sh --init</span>
+              <div className="mb-8">
+                <div className="flex items-center gap-2 mb-2">
+                  <span className="text-primary font-bold">➜</span>
+                  <span className="text-primary">~</span>
+                  <span className="text-blue-400">init</span>
+                  <span className="text-yellow-400">--contact-protocol</span>
+                </div>
+                <div className="text-green-400 font-mono text-lg">🚀 Ready to collaborate? Let's connect!</div>
               </div>
               
-              <div className="grid md:grid-cols-2 gap-8">
+              <div className="grid lg:grid-cols-2 gap-12">
                 {/* Contact Form */}
-                <div>
-                  <h3 className="text-yellow-500 text-xl font-semibold mb-4">Send Message</h3>
-                  <form className="space-y-4">
-                    <div>
-                      <label className="block text-muted-foreground text-sm mb-2">$ echo "Enter your name:"</label>
+                <div className="space-y-6">
+                  <div className="text-center lg:text-left">
+                    <h3 className="text-3xl font-bold bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent mb-2">
+                      Let's Build Something Amazing
+                    </h3>
+                    <p className="text-muted-foreground">
+                      Looking for a QA automation expert? Drop me a message and let's discuss your testing needs.
+                    </p>
+                  </div>
+                  
+                  <form className="space-y-6">
+                    <div className="space-y-2">
+                      <label className="flex items-center gap-2 text-green-400 text-sm font-mono">
+                        <span>$</span>
+                        <span>read</span>
+                        <span className="text-yellow-400">-p</span>
+                        <span className="text-blue-400">"Enter your name: "</span>
+                        <span className="text-purple-400">name</span>
+                      </label>
                       <Input 
                         placeholder="Your Name" 
                         required 
-                        className="bg-muted border-border focus:border-green-500"
+                        className="bg-muted/50 border-2 border-border/50 focus:border-primary/50 focus:ring-primary/20 transition-all duration-300 font-mono"
                       />
                     </div>
-                    <div>
-                      <label className="block text-muted-foreground text-sm mb-2">$ echo "Enter your email:"</label>
+                    
+                    <div className="space-y-2">
+                      <label className="flex items-center gap-2 text-green-400 text-sm font-mono">
+                        <span>$</span>
+                        <span>read</span>
+                        <span className="text-yellow-400">-p</span>
+                        <span className="text-blue-400">"Enter your email: "</span>
+                        <span className="text-purple-400">email</span>
+                      </label>
                       <Input 
                         type="email" 
-                        placeholder="your.email@domain.com" 
+                        placeholder="your.email@company.com" 
                         required 
-                        className="bg-muted border-border focus:border-green-500"
+                        className="bg-muted/50 border-2 border-border/50 focus:border-primary/50 focus:ring-primary/20 transition-all duration-300 font-mono"
                       />
                     </div>
-                    <div>
-                      <label className="block text-muted-foreground text-sm mb-2">$ cat &gt; message.txt</label>
+                    
+                    <div className="space-y-2">
+                      <label className="flex items-center gap-2 text-green-400 text-sm font-mono">
+                        <span>$</span>
+                        <span>cat</span>
+                        <span className="text-yellow-400">&gt;</span>
+                        <span className="text-blue-400">message.txt</span>
+                        <span className="text-purple-400">&lt;&lt;EOF</span>
+                      </label>
                       <Textarea 
-                        rows={5} 
-                        placeholder="Your message here..." 
+                        rows={6} 
+                        placeholder="Tell me about your project, testing requirements, or just say hello!" 
                         required 
-                        className="bg-muted border-border focus:border-green-500"
+                        className="bg-muted/50 border-2 border-border/50 focus:border-primary/50 focus:ring-primary/20 transition-all duration-300 font-mono resize-none"
                       />
                     </div>
-                    <Button 
-                      type="submit" 
-                      className="bg-green-500 hover:bg-green-600 text-black font-semibold"
-                    >
-                      <Mail className="mr-2 h-4 w-4" />
-                      Send Message
-                    </Button>
+                    
+                    <div className="flex gap-4">
+                      <Button 
+                        type="submit" 
+                        className="flex-1 bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-black font-bold text-lg py-3 rounded-lg shadow-lg hover:shadow-green-500/25 transition-all duration-300"
+                      >
+                        <Mail className="mr-2 h-5 w-5" />
+                        Send Message
+                      </Button>
+                      <Button 
+                        type="button"
+                        variant="outline"
+                        className="border-2 border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white transition-all duration-300"
+                      >
+                        <Download className="h-5 w-5" />
+                      </Button>
+                    </div>
                   </form>
                 </div>
 
-                {/* Contact Information */}
-                <div>
-                  <h3 className="text-yellow-500 text-xl font-semibold mb-4">Connect With Me</h3>
+                {/* Contact Information & Social Links */}
+                <div className="space-y-6">
+                  <div className="text-center lg:text-left">
+                    <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mb-4">
+                      Connect & Collaborate
+                    </h3>
+                  </div>
+                  
                   <div className="space-y-4">
-                    <Card className="bg-muted/50">
-                      <CardContent className="p-4">
-                        <div className="flex items-center gap-3">
-                          <Mail className="h-5 w-5 text-green-500" />
-                          <div>
-                            <p className="font-semibold">Email</p>
-                            <p className="text-muted-foreground text-sm">muhammad.salman.qa@email.com</p>
+                    <Card className="group hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-green-500/50 cursor-pointer">
+                      <CardContent className="p-6">
+                        <div className="flex items-center gap-4">
+                          <div className="w-12 h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center shadow-lg group-hover:shadow-green-500/25">
+                            <Mail className="h-6 w-6 text-white" />
                           </div>
+                          <div className="flex-1">
+                            <p className="font-bold text-foreground">Email</p>
+                            <p className="text-muted-foreground font-mono text-sm">muhammad.salman.qa@email.com</p>
+                          </div>
+                          <ExternalLink className="h-4 w-4 text-muted-foreground group-hover:text-green-400 transition-colors" />
                         </div>
                       </CardContent>
                     </Card>
                     
-                    <Card className="bg-muted/50">
-                      <CardContent className="p-4">
-                        <div className="flex items-center gap-3">
-                          <Linkedin className="h-5 w-5 text-blue-500" />
-                          <div>
-                            <p className="font-semibold">LinkedIn</p>
-                            <p className="text-muted-foreground text-sm">linkedin.com/in/muhammad-salman-qa</p>
+                    <Card className="group hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-blue-500/50 cursor-pointer">
+                      <CardContent className="p-6">
+                        <div className="flex items-center gap-4">
+                          <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center shadow-lg group-hover:shadow-blue-500/25">
+                            <Linkedin className="h-6 w-6 text-white" />
                           </div>
+                          <div className="flex-1">
+                            <p className="font-bold text-foreground">LinkedIn</p>
+                            <p className="text-muted-foreground font-mono text-sm">linkedin.com/in/muhammad-salman-qa</p>
+                          </div>
+                          <ExternalLink className="h-4 w-4 text-muted-foreground group-hover:text-blue-400 transition-colors" />
                         </div>
                       </CardContent>
                     </Card>
                     
-                    <Card className="bg-muted/50">
-                      <CardContent className="p-4">
-                        <div className="flex items-center gap-3">
-                          <Github className="h-5 w-5 text-yellow-500" />
-                          <div>
-                            <p className="font-semibold">GitHub</p>
-                            <p className="text-muted-foreground text-sm">github.com/muhammad-salman-qa</p>
+                    <Card className="group hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-purple-500/50 cursor-pointer">
+                      <CardContent className="p-6">
+                        <div className="flex items-center gap-4">
+                          <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center shadow-lg group-hover:shadow-purple-500/25">
+                            <Github className="h-6 w-6 text-white" />
                           </div>
+                          <div className="flex-1">
+                            <p className="font-bold text-foreground">GitHub</p>
+                            <p className="text-muted-foreground font-mono text-sm">github.com/muhammad-salman-qa</p>
+                          </div>
+                          <ExternalLink className="h-4 w-4 text-muted-foreground group-hover:text-purple-400 transition-colors" />
                         </div>
                       </CardContent>
                     </Card>
                     
-                    <Card className="bg-muted/50">
-                      <CardContent className="p-4">
-                        <div className="flex items-center gap-3">
-                          <Download className="h-5 w-5 text-red-500" />
-                          <div>
-                            <p className="font-semibold">Resume</p>
-                            <Button 
-                              variant="ghost" 
-                              className="text-green-500 hover:text-green-600 p-0 h-auto"
-                            >
-                              Download CV
-                            </Button>
-                          </div>
-                        </div>
-                      </CardContent>
-                    </Card>
+                    <div className="pt-4">
+                      <Button 
+                        className="w-full bg-gradient-to-r from-orange-500 to-red-500 hover:from-orange-600 hover:to-red-600 text-white font-bold text-lg py-4 rounded-lg shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                      >
+                        <Download className="mr-2 h-5 w-5" />
+                        Download Resume
+                      </Button>
+                    </div>
                   </div>
                 </div>
               </div>
               
-              <div className="mt-6 text-green-500">
-                Contact module initialized. Ready to receive messages.
+              <div className="mt-8 p-4 bg-muted/30 rounded-lg border-l-4 border-green-400">
+                <div className="text-green-400 font-mono text-sm">
+                  ✓ Contact interface loaded successfully
+                </div>
+                <div className="text-muted-foreground text-xs mt-1">
+                  Response time: &lt;24 hours | Available for: Full-time, Contract, Consulting
+                </div>
               </div>
             </CardContent>
           </Card>
