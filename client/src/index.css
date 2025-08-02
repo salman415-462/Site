@@ -3,70 +3,54 @@
 @tailwind utilities;
 
 :root {
-  --background: hsl(220, 26%, 14%);
-  --foreground: hsl(0, 0%, 95%);
-  --card: hsl(220, 26%, 18%);
-  --card-foreground: hsl(0, 0%, 95%);
-  --popover: hsl(220, 26%, 18%);
-  --popover-foreground: hsl(0, 0%, 95%);
-  --primary: hsl(142, 76%, 36%);
-  --primary-foreground: hsl(220, 26%, 14%);
-  --secondary: hsl(220, 26%, 22%);
-  --secondary-foreground: hsl(0, 0%, 95%);
-  --muted: hsl(220, 26%, 22%);
-  --muted-foreground: hsl(0, 0%, 65%);
-  --accent: hsl(220, 26%, 22%);
-  --accent-foreground: hsl(0, 0%, 95%);
+  --background: hsl(0, 0%, 98%);
+  --foreground: hsl(240, 10%, 9%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(240, 10%, 9%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(240, 10%, 9%);
+  --primary: hsl(220, 90%, 56%);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(220, 14%, 96%);
+  --secondary-foreground: hsl(240, 10%, 9%);
+  --muted: hsl(220, 14%, 96%);
+  --muted-foreground: hsl(240, 3%, 46%);
+  --accent: hsl(220, 14%, 96%);
+  --accent-foreground: hsl(240, 10%, 9%);
   --destructive: hsl(0, 84%, 60%);
-  --destructive-foreground: hsl(0, 0%, 95%);
-  --border: hsl(220, 26%, 28%);
-  --input: hsl(220, 26%, 22%);
-  --ring: hsl(142, 76%, 36%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(220, 13%, 91%);
+  --input: hsl(220, 13%, 91%);
+  --ring: hsl(220, 90%, 56%);
   --radius: 0.75rem;
-  --terminal-green: hsl(142, 76%, 36%);
-  --terminal-blue: hsl(199, 89%, 48%);
-  --terminal-yellow: hsl(54, 91%, 68%);
-  --terminal-orange: hsl(31, 81%, 56%);
-  --terminal-purple: hsl(263, 70%, 50%);
-  --terminal-red: hsl(0, 84%, 60%);
-  --chart-1: hsl(142, 76%, 36%);
-  --chart-2: hsl(199, 89%, 48%);
-  --chart-3: hsl(54, 91%, 68%);
-  --chart-4: hsl(31, 81%, 56%);
-  --chart-5: hsl(263, 70%, 50%);
+  --success: hsl(142, 76%, 36%);
+  --warning: hsl(38, 92%, 50%);
+  --info: hsl(199, 89%, 48%);
 }
 
 .dark {
-  --background: hsl(220, 26%, 14%);
-  --foreground: hsl(0, 0%, 95%);
-  --card: hsl(220, 26%, 18%);
-  --card-foreground: hsl(0, 0%, 95%);
-  --popover: hsl(220, 26%, 18%);
-  --popover-foreground: hsl(0, 0%, 95%);
-  --primary: hsl(142, 76%, 36%);
-  --primary-foreground: hsl(220, 26%, 14%);
-  --secondary: hsl(220, 26%, 22%);
-  --secondary-foreground: hsl(0, 0%, 95%);
-  --muted: hsl(220, 26%, 22%);
-  --muted-foreground: hsl(0, 0%, 65%);
-  --accent: hsl(220, 26%, 22%);
-  --accent-foreground: hsl(0, 0%, 95%);
+  --background: hsl(240, 10%, 4%);
+  --foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 6%, 10%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --popover: hsl(240, 6%, 10%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --primary: hsl(220, 90%, 56%);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(240, 4%, 16%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 4%, 16%);
+  --muted-foreground: hsl(240, 5%, 65%);
+  --accent: hsl(240, 4%, 16%);
+  --accent-foreground: hsl(0, 0%, 98%);
   --destructive: hsl(0, 84%, 60%);
-  --destructive-foreground: hsl(0, 0%, 95%);
-  --border: hsl(220, 26%, 28%);
-  --input: hsl(220, 26%, 22%);
-  --ring: hsl(142, 76%, 36%);
-  --terminal-green: hsl(142, 76%, 36%);
-  --terminal-blue: hsl(199, 89%, 48%);
-  --terminal-yellow: hsl(54, 91%, 68%);
-  --terminal-orange: hsl(31, 81%, 56%);
-  --terminal-purple: hsl(263, 70%, 50%);
-  --terminal-red: hsl(0, 84%, 60%);
-  --chart-1: hsl(142, 76%, 36%);
-  --chart-2: hsl(199, 89%, 48%);
-  --chart-3: hsl(54, 91%, 68%);
-  --chart-4: hsl(31, 81%, 56%);
-  --chart-5: hsl(263, 70%, 50%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 6%, 20%);
+  --input: hsl(240, 6%, 20%);
+  --ring: hsl(220, 90%, 56%);
+  --success: hsl(142, 76%, 36%);
+  --warning: hsl(38, 92%, 50%);
+  --info: hsl(199, 89%, 48%);
 }
 
 .light {
@@ -112,80 +96,17 @@
 }
 
 @layer components {
-  .terminal-window {
-    @apply bg-card border border-border rounded-xl shadow-2xl;
-    background: linear-gradient(135deg, hsl(var(--card)) 0%, hsl(var(--muted)) 100%);
-    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
-  }
-  
-  .terminal-header {
-    @apply px-6 py-4 rounded-t-xl flex items-center gap-3 border-b border-border;
-    background: linear-gradient(135deg, hsl(var(--muted)) 0%, hsl(var(--background)) 100%);
-  }
-  
-  .terminal-dot {
-    @apply w-4 h-4 rounded-full shadow-sm;
-    transition: all 0.2s ease;
-  }
-  
-  .terminal-dot:hover {
-    transform: scale(1.2);
-    box-shadow: 0 0 15px currentColor;
-  }
-  
-  .terminal-content {
-    @apply p-8 font-mono text-base;
-    background: linear-gradient(135deg, hsl(var(--card)) 0%, hsl(var(--background)) 100%);
-  }
-  
-  .typing-animation {
-    overflow: hidden;
-    white-space: nowrap;
-    animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
-  }
-  
-  .skill-bar {
-    @apply h-2 rounded-full transition-all duration-2000 ease-out;
-    background: linear-gradient(90deg, hsl(var(--terminal-green)) 0%, hsl(var(--terminal-blue)) 50%, hsl(var(--terminal-purple)) 100%);
-    box-shadow: 0 0 10px hsl(var(--terminal-green) / 0.3);
-  }
-  
-  .project-card {
-    @apply transition-all duration-300 hover:scale-105;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-  }
-  
-  .project-card:hover {
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-    transform: translateY(-5px) scale(1.02);
+  .clean-card {
+    @apply bg-card border border-border rounded-lg shadow-sm hover:shadow-md transition-all duration-200;
   }
   
   .fade-in {
-    animation: fadeIn 0.8s ease-out forwards;
+    animation: fadeIn 0.6s ease-out forwards;
   }
   
-  .hero-glow {
-    background: radial-gradient(circle at center, hsl(var(--terminal-green) / 0.1) 0%, transparent 70%);
-  }
-  
-  .glass-effect {
-    @apply backdrop-blur-sm border;
-    background: hsl(var(--background) / 0.8);
-    border-color: hsl(var(--border) / 0.5);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-  }
-  
-  .neon-border {
-    border: 1px solid hsl(var(--terminal-green));
-    box-shadow: 0 0 5px hsl(var(--terminal-green) / 0.5),
-                inset 0 0 5px hsl(var(--terminal-green) / 0.2);
-  }
-  
-  .cyber-grid {
-    background-image: 
-      linear-gradient(rgba(142, 196, 36, 0.1) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(142, 196, 36, 0.1) 1px, transparent 1px);
-    background-size: 20px 20px;
+  .glass-navbar {
+    @apply backdrop-blur-md border-b;
+    background: hsl(var(--background) / 0.9);
   }
 }
 
